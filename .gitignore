@@ -1,0 +1,23 @@
+# input data and large outputs
+data/*
+!data/README.md
+*.tif
+*.tif.aux.xml
+*.ovr
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.lock
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
